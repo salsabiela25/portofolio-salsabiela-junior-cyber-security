@@ -1,0 +1,55 @@
+<!-- ==========================================================================
+     DETAIL PROYEK & STUDI KASUS
+     ========================================================================== -->
+<div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+  <div class="modal-content">
+    <button id="modal-close-btn" class="modal-close-btn" aria-label="Tutup Detail Proyek">
+      <i class="ri-close-line"></i>
+    </button>
+
+    <img id="modal-img" src="" alt="Thumbnail Proyek" class="modal-hero-img">
+
+    <div class="modal-body">
+      <div class="project-category" id="modal-cat">Kategori</div>
+      <h2 id="modal-title" style="font-size:1.75rem; margin-top:4px;">Judul Proyek</h2>
+
+      <div class="modal-tags" id="modal-tags"></div>
+
+      <h4 style="margin-top:20px; font-size:1.1rem; color:var(--text-main);">Deskripsi &amp; Latar Belakang:</h4>
+      <p id="modal-desc" style="color:var(--text-muted); line-height:1.7; margin-top:8px;"></p>
+
+      <h4 style="margin-top:24px; font-size:1.1rem; color:var(--text-main);">Fitur Utama &amp; Hasil Pembuktian:</h4>
+      <ul id="modal-features" class="modal-features-list"></ul>
+
+      <div class="modal-action-row">
+        <a id="modal-demo-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          <i class="ri-external-link-line"></i> Buka Demo Langsung
+        </a>
+        <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+          <i class="ri-github-line"></i> Lihat Source Code
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     MODAL: PREVIEW SERTIFIKAT
+     ========================================================================== -->
+<div id="cert-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+  <div class="modal-content" style="max-width: 720px; text-align: center; padding: 24px;">
+    <button id="cert-modal-close-btn" class="modal-close-btn" aria-label="Tutup Preview Sertifikat">
+      <i class="ri-close-line"></i>
+    </button>
+    <img id="cert-modal-img" src="" alt="Sertifikat"
+      style="width: 100%; height: auto; max-height: 70vh; object-fit: contain; border-radius: var(--radius-md); border: 1px solid var(--border-glass);">
+    <h3 id="cert-modal-title" style="margin-top: 18px; font-size: 1.3rem;"></h3>
+    <p id="cert-modal-issuer" style="color: var(--text-muted); font-size: 0.95rem; margin-top: 4px;"></p>
+    <div style="margin-top: 18px; display: flex; justify-content: center;">
+      <a id="cert-modal-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary"
+        style="display: none;">
+        <i class="ri-external-link-line"></i> Verifikasi / Buka Tautan Sertifikat
+      </a>
+    </div>
+  </div>
+</div>

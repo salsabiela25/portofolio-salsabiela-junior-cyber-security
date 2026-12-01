@@ -1,0 +1,143 @@
+﻿<!-- ================= PAGE 7: CONTACT / KONTAK ================= -->
+<section id="page-contact" class="page-view">
+  <div class="section-header">
+    <span class="section-badge"><i class="ri-mail-send-line"></i> Kontak</span>
+    <h2 class="section-title">Hubungi Saya</h2>
+    <p class="section-desc">Silakan hubungi saya melalui email atau media sosial.</p>
+  </div>
+
+  <div class="contact-layout">
+    <div class="contact-info-card">
+      <h3 style="font-size:1.4rem; margin-bottom:8px;">Kontak Saya</h3>
+      <p class="contact-sub">Pilih cara yang paling mudah untuk menghubungi saya:</p>
+
+      <div class="contact-channel-list">
+        <a href="mailto:dyantiss2564@gmail.com" class="channel-item">
+          <div class="channel-icon"><i class="ri-mail-line"></i></div>
+          <div>
+            <div class="channel-label">Email Utama</div>
+            <div class="channel-val">dyantiss2564@gmail.com</div>
+          </div>
+        </a>
+
+        <a href="https://wa.me/6281317470515?text=Halo%20Dyanti,%20saya%20tertarik%20dengan%20portofolio%20Anda"
+          target="_blank" rel="noopener noreferrer" class="channel-item">
+          <div class="channel-icon" style="color:#25D366; background:rgba(37,211,102,0.12);">
+            <i class="ri-whatsapp-line"></i>
+          </div>
+          <div>
+            <div class="channel-label">WhatsApp Langsung (Fast Response)</div>
+            <div class="channel-val">+62 813-1747-0515</div>
+          </div>
+        </a>
+
+        <div class="channel-item">
+          <div class="channel-icon"><i class="ri-map-pin-line"></i></div>
+          <div>
+            <div class="channel-label">Lokasi Saat Ini</div>
+            <div class="channel-val">Depok, Jawa Barat, Indonesia</div>
+          </div>
+        </div>
+
+        <div style="margin-top:20px;">
+          <span style="font-size:0.85rem; color:var(--text-dim); display:block; margin-bottom:12px;">Ikuti saya di media
+            sosial:</span>
+          <div class="social-links">
+            <a href="https://github.com/dyantisalsa" target="_blank" rel="noopener noreferrer" class="social-icon"
+              title="GitHub (dyantisalsa)"><i class="ri-github-fill"></i></a>
+            <a href="https://github.com/salsabiela25" target="_blank" rel="noopener noreferrer" class="social-icon"
+              title="GitHub (salsabiela25)"><i class="ri-github-fill"></i></a>
+            <a href="https://www.linkedin.com/in/dyanti-s-451a20275" target="_blank" rel="noopener noreferrer"
+              class="social-icon" title="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="https://www.instagram.com/dyantisal_?stkn=YnNzdzhpbno1aWZh" target="_blank"
+              rel="noopener noreferrer" class="social-icon" title="Instagram"><i class="ri-instagram-line"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-visual-card" id="contact-interactive-card">
+      <div class="contact-visual-header">
+        <div>
+          <span class="section-badge" style="margin-bottom:6px;"><i class="ri-flashlight-line"></i> Akses Cepat
+            Kontak</span>
+          <h3 style="font-size:1.25rem;">Kartu Kontak Interaktif</h3>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-top:4px;">Klik tombol atau perintah di bawah
+            untuk menyalin kontak &amp; terhubung langsung.</p>
+        </div>
+      </div>
+
+      <div class="contact-orb-scene" id="contact-orb-scene">
+        <div class="contact-orbit orbit-outer"></div>
+        <div class="contact-orbit orbit-middle"></div>
+        <div class="contact-orbit orbit-inner"></div>
+        <button type="button" class="contact-core-badge" id="contact-ping-btn" title="Klik untuk cek status koneksi">
+          <i class="ri-radar-line"></i>
+        </button>
+
+        <button type="button" class="contact-float-pill pill-top-left"
+          onclick="window.copyToClipboard('dyantiss2564@gmail.com', 'Email')">
+          <i class="ri-file-copy-line"></i>
+          <span>Salin Email</span>
+        </button>
+
+        <a href="https://wa.me/6281317470515?text=Halo%20Dyanti,%20saya%20tertarik%20dengan%20portofolio%20Anda"
+          target="_blank" rel="noopener noreferrer" class="contact-float-pill pill-top-right">
+          <i class="ri-whatsapp-line"></i>
+          <span>Chat WhatsApp</span>
+        </a>
+
+        <button type="button" class="contact-float-pill pill-bottom-left"
+          onclick="window.copyToClipboard('+62 813-1747-0515', 'Nomor Telepon')">
+          <i class="ri-phone-line"></i>
+          <span>Salin No. HP</span>
+        </button>
+
+        <a href="cv/CV_Salsa.pdf" target="_blank" rel="noopener noreferrer"
+          class="contact-float-pill pill-bottom-right">
+          <i class="ri-file-pdf-line"></i>
+          <span>Lihat CV</span>
+        </a>
+      </div>
+
+      <div class="contact-deco-terminal">
+        <div class="deco-terminal-bar">
+          <span class="term-dot red"></span>
+          <span class="term-dot yellow"></span>
+          <span class="term-dot green"></span>
+          <span class="term-title">akses_cepat.sh</span>
+        </div>
+        <div class="deco-terminal-actions">
+          <button type="button" class="term-cmd-btn active" data-cmd="status">$ cek_status</button>
+          <button type="button" class="term-cmd-btn" data-cmd="email">$ salin_email</button>
+          <button type="button" class="term-cmd-btn" data-cmd="wa">$ salin_wa</button>
+          <button type="button" class="term-cmd-btn" data-cmd="linkedin">$ buka_linkedin</button>
+        </div>
+        <div class="deco-terminal-body" id="contact-terminal-output">
+          <div class="term-line"><span class="term-prompt">$</span> cek_status</div>
+          <div class="term-line term-output"><i class="ri-checkbox-circle-fill"></i> Online &amp; siap dihubungi (WFO /
+            Hybrid / Remote)</div>
+          <div class="term-line term-output"><i class="ri-time-line"></i> Estimasi balasan: &lt; 5 jam via WhatsApp /
+            Email</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-deco-strip">
+    <div class="deco-strip-item">
+      <i class="ri-mail-check-line"></i>
+      <span>Balasan Email Cepat</span>
+    </div>
+    <div class="deco-strip-divider"></div>
+    <div class="deco-strip-item">
+      <i class="ri-global-line"></i>
+      <span>WFO / Hybrid / Remote</span>
+    </div>
+    <div class="deco-strip-divider"></div>
+    <div class="deco-strip-item">
+      <i class="ri-sparkling-2-line"></i>
+      <span>Terbuka untuk Peluang Baru</span>
+    </div>
+  </div>
+</section>

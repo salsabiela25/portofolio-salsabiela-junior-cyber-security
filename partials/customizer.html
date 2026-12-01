@@ -1,0 +1,76 @@
+﻿<!-- ==========================================================================
+     TEMA BG DAN TEXT LIVE
+     ========================================================================== -->
+<aside id="customizer-drawer" class="customizer-drawer">
+  <div class="drawer-head">
+    <h3 style="font-size:1.15rem; display:flex; align-items:center; gap:8px;">
+      <i class="ri-palette-line" style="color:var(--accent-primary);"></i> Kustomisasi Tampilan
+    </h3>
+    <button id="close-customizer-btn" style="color:var(--text-muted); font-size:1.4rem;">
+      <i class="ri-close-line"></i>
+    </button>
+  </div>
+
+  <div style="margin-bottom:20px;">
+    <label class="form-label">Pilih Tema Warna Favorit:</label>
+    <div class="theme-options-grid">
+      <button class="theme-opt-btn active" data-theme="default">
+        <span class="color-dot" style="background:#6366f1;"></span> Cyber Midnight
+      </button>
+      <button class="theme-opt-btn" data-theme="violet">
+        <span class="color-dot" style="background:#a855f7;"></span> Royal Violet
+      </button>
+      <button class="theme-opt-btn" data-theme="aurora">
+        <span class="color-dot" style="background:#10b981;"></span> Aurora Emerald
+      </button>
+      <button class="theme-opt-btn" data-theme="sky">
+        <span class="color-dot" style="background:#6D9FE8;"></span>Sky Serenity
+      </button>
+      <button class="theme-opt-btn" data-theme="pink">
+        <span class="color-dot" style="background:#D982B5;"></span>Blush Aurora
+      </button>
+      <button class="theme-opt-btn" data-theme="gray">
+        <span class="color-dot" style="background:#718096;"></span>Soft Slate
+      </button>
+    </div>
+  </div>
+
+  <div style="border-top:1px solid var(--border-glass); padding-top:20px; flex-grow:1;">
+    <label class="form-label" style="margin-bottom:12px;">Ubah Data Profil Singkat (Live Test):</label>
+    <div class="form-group">
+      <label class="form-label" style="font-size:0.8rem;">Nama Anda:</label>
+      <input type="text" id="input-name" class="form-input" style="padding:8px 12px; font-size:0.88rem;">
+    </div>
+    <div class="form-group">
+      <label class="form-label" style="font-size:0.8rem;">Keahlian / Job Title:</label>
+      <input type="text" id="input-title" class="form-input" style="padding:8px 12px; font-size:0.88rem;">
+    </div>
+    <div class="form-group">
+      <label class="form-label" style="font-size:0.8rem;">Nomor WhatsApp:</label>
+      <input type="text" id="input-whatsapp" class="form-input" style="padding:8px 12px; font-size:0.88rem;">
+      <div class="form-group">
+        <label class="form-label" style="font-size:0.8rem;">Foto Profil Perangkat:</label>
+        <div style="display:flex; gap:8px;">
+          <label for="drawer-avatar-file" class="btn-secondary"
+            style="flex:1; justify-content:center; padding:8px 12px; font-size:0.82rem; cursor:pointer; text-align:center;">
+            <i class="ri-upload-2-line"></i> Pilih Foto Baru
+          </label>
+          <input type="file" id="drawer-avatar-file" accept="image/*" style="display:none;">
+          <button id="reset-avatar-btn" class="action-btn" title="Kembalikan ke Avatar Default"
+            style="width:38px; height:38px; flex-shrink:0;">
+            <i class="ri-refresh-line"></i>
+          </button>
+        </div>
+        <div id="avatar-status-hint" style="font-size:0.75rem; color:var(--text-dim); margin-top:4px;">
+          Foto tersimpan otomatis di perangkat browser Anda.
+        </div>
+      </div>
+      <button id="save-profile-btn" class="btn-primary" style="width:100%; justify-content:center; padding:10px;">
+        <i class="ri-check-line"></i> Simpan &amp; Terapkan
+      </button>
+    </div>
+
+    <div style="font-size:0.78rem; color:var(--text-dim); text-align:center;">
+      Perubahan data di sini langsung tampil secara instan di layar.
+    </div>
+</aside>
